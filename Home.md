@@ -24,6 +24,6 @@ Agent integration, isolated PR testing and production deployment are not yet ena
 ## Documentation
 
 - [[Architecture](https://github.com/Rizvi-07/snowflake-agent-team/wiki/Architecture)](https://github.com/Rizvi-07/snowflake-agent-team/wiki/Architecture)
-- [[Developer Instructions](https://github.com/Rizvi-07/snowflake-agent-team/wiki/Deployment-Rules)
+- [[Developer Instructions](https://github.com/Rizvi-07/snowflake-agent-team/wiki/Developer Instructions)
 - [[Reviewer Instructions](https://github.com/Rizvi-07/snowflake-agent-team/wiki/Reviewer-Instructions)](https://github.com/Rizvi-07/snowflake-agent-team/wiki/Reviewer-Instructions)
 - [[Deployment Rules](https://github.com/Rizvi-07/snowflake-agent-team/wiki/Deployment-Rules)](https://github.com/Rizvi-07/snowflake-agent-team/wiki/Deployment-Rules)
